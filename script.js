@@ -3,7 +3,7 @@ function firstWord(s) {
 	s=s.trim()
 	let news=s.split(" ")
 
-	return news[0]
+	return news.length>0 ? news[0]:""
 	
 }
 
